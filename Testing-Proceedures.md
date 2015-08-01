@@ -1,5 +1,4 @@
 #Manual Tests
-***
 
 ## Home Page Tests
 
