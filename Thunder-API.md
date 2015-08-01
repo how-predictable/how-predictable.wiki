@@ -1,7 +1,5 @@
 # Thunder APIS
 
-***
-
 ## Getting the Weather
 
 ### Forecasts
