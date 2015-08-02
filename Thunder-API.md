@@ -56,4 +56,25 @@ This array is sorted so the first element is today's weather and tomorrows the n
 	...
     ]
 This array is sorted so the first element is the weather 31 days ago, and so on.
-Note: at this time "NA" is a possible value for either of the temperature values.
+Note: at this time "NA" is a possible value for either of the temperature values.\
+
+## Getting Powershop
+
+### Authenticating User
+
+Make a `GET` request to `/api/powershop/auth` no arguments are needed
+
+
+### Getting Usage Data
+
+Make a `GET` request to `/api/powershop/usage_data` with the parameters:
+
+##### Parameters
+
+* `start_date`: The start date of the data, in the format `YYYY-MM-DD`
+* `start_date`: The end date of the data, in the format `YYYY-MM-DD`
+* `token`: The OAuth key the user was given after authentication
+
+##### Returns
+
+A JSON in the format as described in [Powershop's API documentation](https://github.com/powershop/powershop-api/blob/master/doc/Powershop%20API%20v2.0.pdf?raw=true)
